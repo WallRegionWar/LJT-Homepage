@@ -28,7 +28,7 @@ Professor Junxian He previously advised me during my undergraduate studies at Sh
 
 ## Publications
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). **First author**. arXiv. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025). **First author**. arXiv. GitHub code repository: available. Co-authors: Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025). **First author**. arXiv. Co-authors: Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. GitHub code repository: `Vision4Chart`.
 3. **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024). **First author**. Co-authors: Shiqi Chen, Yu Cheng, Junxian He. GitHub code repository: `Universal_Truthfulness_Hyperplane`.
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024). Co-authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
