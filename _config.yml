@@ -1,1 +1,24 @@
-test
+title: "Junteng Liu"
+name: &name "Junteng Liu"
+description: &description "Junteng Liu's academic homepage"
+url: https://wallregionwar.github.io
+baseurl: "/LJT-Homepage"
+repository: "WallRegionWar/LJT-Homepage"
+author:
+  avatar: "profile.png"
+  name: "Junteng Liu"
+  bio: "First-year Ph.D. candidate at HKUST NLP Group"
+  employer: "Hong Kong University of Science and Technology"
+  email: "jliugi@connect.ust.hk"
+  googlescholar: "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
+  github: "Vicent0205"
+  twitter: "junteng88716710"
+publication_category:
+  conferences:
+    title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
+  books:
+    title: 'Books'
+  manuscripts:
+    title: 'Journal Articles'
